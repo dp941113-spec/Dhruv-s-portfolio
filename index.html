@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f4" />
+    <title>Dhruv Patel — Full-Stack Developer &amp; MCA Student</title>
+    <meta
+      name="description"
+      content="Dhruv Patel is a full-stack developer and MCA student in Mumbai. Explore ActiveLife, SmartPayGuard, and his work with React, Python, and MongoDB."
+    />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="assets/fonts/instrument-roman.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script>
+      try {
+        if (localStorage.getItem('dp-glass-theme') === 'dark')
+          document.documentElement.dataset.theme = 'dark';
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="projects.css" />
+    <script defer src="prism.js"></script>
+    <script defer src="portfolio.js"></script>
+    <script defer src="projects.js"></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <filter id="backdrop-key" color-interpolation-filters="sRGB">
+        <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -1 -1 -6 0 7.7" />
+      </filter>
+      <symbol id="brand" viewBox="0 0 65 50">
+        <g fill="currentColor" stroke="none" fill-rule="evenodd">
+          <path
+            d="M23 3h8v33h-7.6v-3.2c-2.2 2.6-5.2 4-9.1 4C6.9 36.8 1 31 1 23S6.9 9.2 14.3 9.2c3.7 0 6.6 1.2 8.7 3.5Zm-7 13.1c-4 0-6.9 3-6.9 6.9s2.9 6.9 6.9 6.9 7-3 7-6.9-3-6.9-7-6.9Z"
+          />
+          <path
+            d="M41.5 46h-8V10h7.6v3.2c2.2-2.6 5.2-4 9.1-4 7.4 0 13.3 5.8 13.3 13.8s-5.9 13.8-13.3 13.8c-3.7 0-6.6-1.2-8.7-3.5ZM48.5 30c4 0 6.9-3 6.9-7s-2.9-6.9-6.9-6.9-7 3-7 6.9 3 7 7 7Z"
+          />
+          <circle fill="var(--accent)" cx="59.6" cy="42.4" r="4.2" />
+        </g>
+      </symbol>
+      <symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7" /></symbol>
+      <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7" /></symbol>
+      <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+      <symbol id="moon" viewBox="0 0 24 24">
+        <path d="M20.8 14A9.1 9.1 0 0 1 10 3.2 9.1 9.1 0 1 0 20.8 14Z" />
+      </symbol>
+      <symbol id="sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4.3" />
+        <path
+          d="M12 1.5v2M12 20.5v2M22.5 12h-2M3.5 12h-2M4.5 4.5 6 6m12 12 1.5 1.5M4.5 19.5 6 18m12-12 1.5-1.5"
+        />
+      </symbol>
+      <symbol id="download" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+      </symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="3" />
+        <path d="m3 6 8 6a2 2 0 0 0 2 0l8-6" />
+      </symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.72-4.04-1.41-4.04-1.41-.55-1.38-1.34-1.75-1.34-1.75-1.09-.75.09-.73.09-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49.99.1-.77.42-1.3.76-1.6-2.66-.3-5.46-1.34-5.46-5.94 0-1.31.47-2.39 1.24-3.23-.12-.3-.54-1.53.12-3.18 0 0 1.01-.33 3.3 1.23a11.4 11.4 0 0 1 6.02 0c2.29-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.77.84 1.24 1.92 1.24 3.23 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.23v3.27c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"
+        />
+      </symbol>
+      <symbol id="linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.47v6.27ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.02H3.56V9h3.56ZM22.22 0H1.77C.8 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"
+        />
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.6" />
+      </symbol>
+      <symbol id="phone" viewBox="0 0 24 24">
+        <path
+          d="M6.1 2.6H4.3A2.4 2.4 0 0 0 2 5.1C3.2 13.8 10.2 20.8 18.9 22a2.4 2.4 0 0 0 2.5-2.3v-2.2a2 2 0 0 0-1.7-2l-3.3-.8a2.4 2.4 0 0 0-2.1.5l-1.6 1.4a19.3 19.3 0 0 1-5.3-5.3l1.4-1.6a2.4 2.4 0 0 0 .5-2.1l-.8-3.3a2.3 2.3 0 0 0-2.4-1.7Z"
+        />
+      </symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2.5" />
+        <path d="M15 4.5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h.5" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M15 4h5v5m-5 11h5v-5M4 9V4h5M4 15v5h5" /></symbol>
+      <symbol id="stack" viewBox="0 0 24 24">
+        <path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5" />
+      </symbol>
+      <symbol id="degree" viewBox="0 0 24 24">
+        <path d="m1 9 11-5 11 5-11 5ZM5 11v6c4 3 10 3 14 0v-6M22 9v7" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip navigation</a>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Dhruv Patel home">
+        <span class="prism-mark"></span><svg><use href="#brand" /></svg>
+      </a>
+      <div class="bar">
+        <button class="menu" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">
+          <span class="status-dot"></span><span class="current">Menu</span>
+          <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav aria-label="Main" id="nav">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact" class="talk">Contact</a>
+        </nav>
+      </div>
+      <div class="head-actions">
+        <button class="glass round theme" aria-label="Switch to dark theme">
+          <svg class="moon"><use href="#moon" /></svg><svg class="sun"><use href="#sun" /></svg>
+        </button>
+        <a
+          href="assets/Dhruv-Patel-CV.pdf"
+          download="Dhruv-Patel-CV.pdf"
+          class="glass dark resume"
+          data-cursor="Save"
+          >Download CV <svg><use href="#download" /></svg
+        ></a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" id="home" aria-label="Introduction">
+        <div class="sculpture" aria-hidden="true">
+          <picture
+            ><source media="(max-aspect-ratio:3/5)" srcset="assets/glass-mobile.webp" />
+            <source media="(max-aspect-ratio:6/5)" srcset="assets/glass-tablet.webp" />
+            <img src="assets/glass.webp" alt=""
+          /></picture>
+          <canvas></canvas>
+        </div>
+        <div class="intro">
+          <h1>Dhruv Patel</h1>
+          <p class="role">Full-Stack Developer &amp; MCA Student</p>
+          <div class="calls">
+            <a class="glass hero-button" href="#projects" data-cursor="Explore"
+              >View projects <svg><use href="#arrow-down" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="hero-base">
+          <div class="local">
+            <svg><use href="#pin" /></svg><span>Mumbai, IN</span><time></time>
+          </div>
+          <a class="explore" href="#about" aria-label="Scroll to About"
+            ><svg><use href="#arrow-down" /></svg
+          ></a>
+          <div class="socials">
+            <a
+              href="https://github.com/dp941113-spec"
+              aria-label="GitHub profile"
+              target="_blank"
+              rel="noopener"
+              data-cursor="Open"
+              ><svg><use href="#github" /></svg
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/dhruv-patel-49231a301"
+              aria-label="LinkedIn profile"
+              target="_blank"
+              rel="noopener"
+              data-cursor="Open"
+              ><svg><use href="#linkedin" /></svg
+            ></a>
+            <a href="mailto:dp941113@gmail.com" aria-label="Email Dhruv" data-cursor="Email"
+              ><svg><use href="#mail" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="page-section">
+        <div class="inner">
+          <div class="about-grid">
+            <div class="portrait">
+              <img
+                src="assets/dhruv.jpg"
+                alt="Portrait of Dhruv Patel in a black suit"
+                width="460"
+                height="460"
+              />
+              <span class="location"
+                ><svg><use href="#pin" /></svg>Mumbai, India</span
+              >
+            </div>
+            <div class="about-copy">
+              <div class="eyebrow mono">01 / About</div>
+              <h2>About me</h2>
+              <p class="standfirst">
+                I’m Dhruv Deepak Patel, a developer and master’s student based in Mumbai.
+              </p>
+              <p>
+                I’m studying computer applications at TIMSCDR. I enjoy working on both sides of a web app,
+                from designing a dashboard in React to writing the Python API behind it.
+              </p>
+              <p>
+                Outside of tech, I’ve performed in dance and street theatre productions. As cultural
+                secretary at Sailee Degree College, I also helped run the events that brought us on stage.
+              </p>
+              <p class="languages"><strong>Languages</strong> English, Hindi, Marathi and Gujarati</p>
+
+              <div class="about-actions">
+                <a
+                  class="glass"
+                  href="assets/Dhruv-Patel-CV.pdf"
+                  download="Dhruv-Patel-CV.pdf"
+                  data-cursor="Save"
+                  >Download CV <svg><use href="#download" /></svg
+                ></a>
+                <div class="socials">
+                  <a
+                    href="https://github.com/dp941113-spec"
+                    aria-label="GitHub profile"
+                    target="_blank"
+                    rel="noopener"
+                    data-cursor="Open"
+                    ><svg><use href="#github" /></svg
+                  ></a>
+                  <a
+                    href="https://www.linkedin.com/in/dhruv-patel-49231a301"
+                    aria-label="LinkedIn profile"
+                    target="_blank"
+                    rel="noopener"
+                    data-cursor="Open"
+                    ><svg><use href="#linkedin" /></svg
+                  ></a>
+                  <a href="mailto:dp941113@gmail.com" aria-label="Email Dhruv" data-cursor="Email"
+                    ><svg><use href="#mail" /></svg
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="toolkit">
+            <h3 class="mono">
+              <svg><use href="#stack" /></svg>Tech stack
+            </h3>
+            <ul>
+              <li><img src="assets/icons/react.svg" alt="" />React</li>
+              <li><img src="assets/icons/javascript.svg" alt="" />JavaScript</li>
+              <li><img src="assets/icons/python.svg" alt="" />Python</li>
+              <li><img class="flask" src="assets/icons/flask.svg" alt="" />Flask</li>
+              <li><img src="assets/icons/mongodb.svg" alt="" />MongoDB</li>
+              <li><img src="assets/icons/html5.svg" alt="" />HTML5</li>
+              <li><img src="assets/icons/css3.svg" alt="" />CSS3</li>
+              <li><img src="assets/icons/git.svg" alt="" />Git</li>
+            </ul>
+          </div>
+
+          <div class="education">
+            <h3>
+              <svg><use href="#degree" /></svg> Education
+            </h3>
+            <div class="study">
+              <span class="mono">2026 — 2028 · In progress</span>
+              <h4>Master of Computer Applications</h4>
+              <p>Thakur Institute of Management Studies, Career Development &amp; Research, Mumbai</p>
+            </div>
+            <div class="study">
+              <span class="mono">2023 — 2026</span>
+              <h4>Bachelor of Computer Applications</h4>
+              <p>
+                Sailee Degree College, followed by my final year at Thakur College of Science and Commerce,
+                Mumbai
+              </p>
+            </div>
+            <div class="study">
+              <span class="mono">Certificate</span>
+              <h4>Deloitte Data Analytics</h4>
+              <p>Virtual Experience Program</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="page-section projects">
+        <div class="inner">
+          <div class="eyebrow mono">02 / Projects</div>
+          <h2>Selected work</h2>
+          <article class="project">
+            <div class="preview-frame">
+              <span class="screen active-screen" aria-hidden="true"></span>
+              <button
+                class="preview"
+                data-open="active"
+                aria-label="Explore the ActiveLife dashboard demo"
+                data-cursor="Explore"
+              >
+                <span class="zoom"
+                  ><svg><use href="#expand" /></svg
+                ></span>
+              </button>
+            </div>
+            <div class="description">
+              <div class="mono tag"><span class="dot"></span>Live app · Fitness</div>
+              <h3>ActiveLife</h3>
+              <p>
+                I built a fitness dashboard that brings BMI tracking, personalized Indian meal plans and
+                weekly AI workouts into one place.
+              </p>
+              <ul class="pills">
+                <li>React</li>
+                <li>Flask</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="glass primary"
+                  href="https://activelife-mu.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                  data-cursor="Open"
+                  >Live site <svg><use href="#arrow-up-right" /></svg
+                ></a>
+                <a
+                  class="text-link"
+                  href="https://github.com/dp941113-spec/Activelife"
+                  target="_blank"
+                  rel="noopener"
+                  data-cursor="Code"
+                  ><svg><use href="#github" /></svg>GitHub</a
+                >
+              </div>
+              <button class="text-link tour" data-open="active">
+                Try the dashboard demo <svg><use href="#arrow-right" /></svg>
+              </button>
+            </div>
+          </article>
+          <article class="project">
+            <div class="preview-frame">
+              <span class="screen smart-screen" aria-hidden="true"></span>
+              <button
+                class="preview"
+                data-open="smart"
+                aria-label="View SmartPayGuard dashboard with sample data"
+                data-cursor="View"
+              >
+                <span class="zoom"
+                  ><svg><use href="#expand" /></svg
+                ></span>
+              </button>
+            </div>
+            <div class="description">
+              <div class="mono tag">MCA capstone · Fintech</div>
+              <h3>SmartPayGuard</h3>
+              <p>
+                For this team project, I built the Python APIs, MongoDB data model and fraud scoring logic.
+                I also integrated Groq to help analysts understand why a payment was flagged.
+              </p>
+              <ul class="pills">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>MongoDB</li>
+                <li>Groq</li>
+              </ul>
+              <div class="project-links">
+                <button class="glass dark" data-open="smart" data-cursor="View">
+                  View dashboard <svg><use href="#expand" /></svg>
+                </button>
+                <a
+                  class="text-link"
+                  href="https://github.com/dp941113-spec/SmartPayGuard"
+                  target="_blank"
+                  rel="noopener"
+                  data-cursor="Code"
+                  ><svg><use href="#github" /></svg>GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <div class="other-work">
+            <h3>Other projects</h3>
+            <details>
+              <summary>Food delivery website <span class="mono">HTML · CSS · JSP</span></summary>
+              <p>
+                I built a multi-page food delivery site using JavaServer Pages, focusing on consistent
+                layouts and simple navigation between pages.
+              </p>
+            </details>
+            <details>
+              <summary>Viraj Computers <span class="mono">Local business · Web</span></summary>
+              <p>
+                A responsive catalogue for a computer shop in Nallasopara East, covering new and used
+                computers, accessories, CCTV systems and repair services.
+              </p>
+              <a
+                class="text-link"
+                href="https://github.com/dp941113-spec/viraj-computers"
+                target="_blank"
+                rel="noopener"
+                >Project overview on GitHub <svg><use href="#arrow-up-right" /></svg
+              ></a>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="page-section">
+        <div class="inner">
+          <div class="eyebrow mono">03 / Experience</div>
+          <h2>Experience</h2>
+          <div class="roles">
+            <article>
+              <div class="mono">January 2026</div>
+              <h3>Consultant Intern<small>EnFuse Solutions Ltd</small></h3>
+              <p>
+                I supported online proctoring operations and coordinated tasks with teammates during exam
+                sessions.
+              </p>
+            </article>
+            <article>
+              <div class="mono">2024 · Two months</div>
+              <h3>Data Entry Executive<small>Medical claims</small></h3>
+              <p>
+                I updated medical claim records in Zoho ERP and used Excel to format data, validate entries
+                and maintain reports.
+              </p>
+            </article>
+            <article>
+              <div class="mono">Event operations</div>
+              <h3>Corporate Event Coordinator<small>Mumbai</small></h3>
+              <p>
+                I helped coordinate on-site operations for events at NESCO, Jio World Centre and JW
+                Marriott.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="page-section contact">
+        <div class="inner">
+          <div class="eyebrow mono">04 / Contact</div>
+          <h2>Let’s talk</h2>
+          <p>Have an internship or a project in mind? I’d love to hear from you.</p>
+          <div class="contact-actions">
+            <div class="contact-method">
+              <a class="glass" href="mailto:dp941113@gmail.com" data-cursor="Email"
+                ><svg><use href="#mail" /></svg>dp941113@gmail.com</a
+              >
+              <button
+                class="glass round copy"
+                aria-label="Copy email address"
+                data-copy="dp941113@gmail.com"
+              >
+                <svg><use href="#copy" /></svg>
+              </button>
+            </div>
+            <div class="contact-method">
+              <a class="glass" href="tel:+918237890623" data-cursor="Call"
+                ><svg><use href="#phone" /></svg><span>+91 8237890623</span></a
+              >
+              <button class="glass round copy" aria-label="Copy phone number" data-copy="+918237890623">
+                <svg><use href="#copy" /></svg>
+              </button>
+            </div>
+            <span class="copy-status" role="status"></span>
+          </div>
+          <footer>
+            <span>© <span id="year">2026</span> Dhruv Patel</span>
+            <a href="https://github.com/dp941113-spec" target="_blank" rel="noopener" class="text-link"
+              >GitHub <svg><use href="#arrow-up-right" /></svg
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/dhruv-patel-49231a301"
+              target="_blank"
+              rel="noopener"
+              class="text-link"
+              >LinkedIn <svg><use href="#arrow-up-right" /></svg
+            ></a>
+            <a class="glass round" href="#home" aria-label="Back to top"
+              ><svg><use href="#arrow-up" /></svg
+            ></a>
+          </footer>
+        </div>
+      </section>
+    </main>
+    <dialog aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <h2 id="dialog-title"></h2>
+        <button class="glass round close-dialog" aria-label="Close preview" autofocus>
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div class="dialog-body"></div>
+      <div class="dialog-footer"></div>
+    </dialog>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+  </body>
+</html>
